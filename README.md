@@ -1,4 +1,4 @@
-# Trabalho Final — Testes de Performance com k6
+# Trabalho Final Testes de Performance com k6
 
 Projeto desenvolvido para a disciplina **PGATS — Automação de Testes de Performance**.  
 API testada: eCommerce Performance Lab (Express.js, banco em memória).
@@ -71,4 +71,4 @@ SLO definido: latência média < 400ms e taxa de erros < 1%.
 | GET /products | 611ms | ✗ SLO violado |
 | GET /search/products | 1.410ms | ✗ SLO violado |
 
-Evidências em `evidencias_performance.docx` e nos dashboards HTML gerados.
+Evidências em <EvidenciasTeste_de_Performance> e nos dashboards HTML gerados.
